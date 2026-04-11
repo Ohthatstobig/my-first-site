@@ -39,7 +39,7 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
-      title: '🏒 Привет! Я Саша'
+      title: '🏒 Привет! Я Платон'
       subtitle: ''
       text: |-
         Я студент 1 курса Академии Творческих Индустрий (АТИ) РУДН, направление — IT / Data Science. Моя цель — стать аналитиком данных: превращать хаос цифр в понятные инсайты и помогать бизнесу принимать крутые решения.
