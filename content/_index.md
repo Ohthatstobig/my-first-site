@@ -42,11 +42,11 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        Привет! Я студент 1 курса РУДН (направление — IT / Data Science). Моя цель — стать дата-сайентистом, поэтому я углублённо изучаю анализ данных, машинное обучение и всё, что связано с «большими данными».*
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        В свободное время применяю разные методы — от качественных до количественных — чтобы исследовать, как технологии и IT влияют на экономику. Люблю разбираться в трендах и искать инсайты в цифрах.
 
-        Please reach out to collaborate 😃
+        Если есть интересные проекты или задачи по анализу данных — давайте collaborate! 😃
     design:
       columns: '1'
   - block: collection
